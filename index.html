@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iTechConnectSA - Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Load your script.js -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <!-- Logo -->
+  <a href="index.html" class="logo">
+    <img src="images/logo22.png" alt="iTechConnectSA Logo" style="height:40px;"> iTechConnecSA
+  </a>
+
+  <div class="header-right">
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="products.html">iPhones</a></li>
+        <li><a href="macbooks.html">MacBooks</a></li>
+        <li><a href="airpods.html">AirPods</a></li>
+        <li><a href="watches.html">Watches</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- 👤 Account Icon with dropdown -->
+    <div class="account-icon">
+      <!-- Only the image toggles the menu -->
+      <img src="images/profile1.png" 
+           alt="Account" 
+           style="width:22px; height:22px; filter:invert(1); cursor:pointer;"
+           onclick="toggleAccountMenu()">
+
+      <!-- Dropdown stays open when typing -->
+      <div id="account-dropdown" class="account-dropdown" onclick="event.stopPropagation();" style="display:none;">
+        <!-- Login Form -->
+        <form method="POST" action="account.php">
+          <h4>Log In</h4>
+          <input type="email" name="email" placeholder="Email" required>
+          <input type="password" name="password" placeholder="Password" required>
+          <button type="submit" name="login">Log In</button>
+        </form>
+
+        <hr>
+
+        <!-- Signup Form -->
+        <form method="POST" action="account.php">
+          <h4>Register</h4>
+          <input type="text" name="name" placeholder="Full Name" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <input type="password" name="password" placeholder="Password" required>
+          <button type="submit" name="signup">Create Account</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- 🛒 Cart Icon -->
+    <div class="cart-icon" onclick="toggleCart()">
+      🛒 <span id="cart-count">0</span>
+      <div id="cart-dropdown" class="cart-dropdown" style="display:none;">
+        <div id="cart-items"></div>
+        <button onclick="checkout()">Checkout</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Banner -->
+<section class="hero-banner">
+  <div class="banner-content">
+    <h1>Premium Apple Devices</h1>
+    <p>Explore the latest iPhones, MacBooks, Watches & AirPods</p>
+    <a href="products.html" class="btn">Shop Products</a>
+  </div>
+  <div class="banner-visual">
+    <img src="images/AppleDevicesBanner1.jpg" alt="Apple devices banner">
+  </div>
+</section>
+
+<!-- Featured Products -->
+<section class="featured">
+  <h2>Featured — iPhone 17 Pro Max</h2>
+  <div class="grid">
+    <!-- iPhone -->
+    <div class="product-tile">
+      <img src="images/iphone17promax1.jpg" alt="iPhone 17 Pro Max">
+      <h3>iPhone 17 Pro Max</h3>
+      <p class="storage">512GB</p>
+      <p class="price">R22,500</p>
+      <a href="products.html" class="btn-view">View</a>
+    </div>
+
+    <!-- MacBook -->
+    <div class="product-tile">
+      <img src="images/MacBookProM3.jpg" alt="MacBook Pro M3">
+      <h3>MacBook Pro M3</h3>
+      <p class="storage">512GB</p>
+      <p class="price">R24,999</p>
+      <a href="macbooks.html" class="btn-view">View</a>
+    </div>
+
+    <!-- AirPods -->
+    <div class="product-tile">
+      <img src="images/AirPodsPro2.jpg" alt="AirPods Pro 2">
+      <h3>AirPods Pro 2</h3>
+      <p class="storage">—</p>
+      <p class="price">R3,999</p>
+      <a href="airpods.html" class="btn-view">View</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 iTechConnectSA. All Rights Reserved.</p>
+  <p>Address: 413 Robert Sobukwe Street, Gauteng, South Africa | Phone: +27 11 123 4567</p>
+  
+  <div class="social-links">
+    <a href="https://www.facebook.com/itechconnectsa" target="_blank">Facebook</a> |
+    <a href="https://www.instagram.com/itechconnectsa" target="_blank">Instagram</a> |
+    <a href="https://www.twitter.com/itechconnectsa" target="_blank">Twitter</a>
+  </div>
+</footer>
+
+
+</body>
+</html>
